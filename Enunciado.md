@@ -5,6 +5,8 @@ administración de la facultad. El programa deberá cumplir como mínimo con
 los puntos enumerados debajo del diagrama. Tanto el diagrama como los puntos
 bajo del mismo deben ser cumplidos para que se obtenga la nota máxima.
 ***
+![Diagrama_de_clases](https://user-images.githubusercontent.com/70235306/192121198-79765dfd-da57-464f-a2d4-cf15bbdd6187.png)
+***
 ## Requerimientos:
 
 1- Agregar Carreras a una Facultad. 
