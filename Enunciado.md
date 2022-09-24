@@ -1,18 +1,18 @@
-## TRABAJO PRÁCTICO: LA FACULTAD
+# TRABAJO PRÁCTICO: LA FACULTAD
 ***
 Desarrollar un programa utilizando código Java que permita estructurar la
 administración de la facultad. El programa deberá cumplir como mínimo con
-los puntos enumerados debajo del diagrama. Tanto el diagrama como los pun-
-tos bajo del mismo deben ser cumplidos para que se obtenga la nota máxima.
+los puntos enumerados debajo del diagrama. Tanto el diagrama como los puntos
+bajo del mismo deben ser cumplidos para que se obtenga la nota máxima.
 ***
-# Requerimientos:
+## Requerimientos:
 
 1- Agregar Carreras a una Facultad. 
 
 2- Eliminar Carreras de la facultad. 
 
-3- Eliminar Estudiantes de una facultad implica que se elimine el estu-
-diante de cada una de las materias a las cuales se inscribió. 
+3- Eliminar Estudiantes de una facultad implica que se elimine el estudiante
+de cada una de las materias a las cuales se inscribió. 
 
 4- Agregar materias a una Carrera.
 
@@ -39,9 +39,9 @@ elementos de la clase contenida, es decir que de la clase Facultad se
 listará las Carreras, de la clase Carreras las materias, etc. Siempre
 en orden alfabético. 
 
-13- El método verCantidad() de la interface Información muestra la can-
-tidad de elementos que contiene, es decir que en el caso de la clase Ca-
-rreras, devolverá la cantidad de materias que posee, en el caso de la
+13- El método verCantidad() de la interface Información muestra la cantidad
+de elementos que contiene, es decir que en el caso de la clase Carreras,
+devolverá la cantidad de materias que posee, en el caso de la
 clase Materias, la cantidad de estudiantes que tienen, etc. 
 
 14- Los constructores de todas las clases deben inicializar o cargar
@@ -51,5 +51,5 @@ cada uno de los atributos que posee.
 los datos de la clase y los métodos getters y setter por cada una de sus
 atributos.
 
-16- Todos los lugares que signifiquen el ingreso de datos deberán esta-
-blecer controles por posibles ingresos erróneos de datos.
+16- Todos los lugares que signifiquen el ingreso de datos deberán establecer
+controles por posibles ingresos erróneos de datos.
